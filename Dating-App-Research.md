@@ -1,5 +1,3 @@
-# Dating App Research
-
 Every project needs research to find out more information about existing projects. This is why im gonna use **Benchmark Creation** to find out more information about similar dating apps and what kind of features they have. There are a few different dating apps im gonna research:
 
 - [Tinder](https://tinder.com/?lang=nl)
