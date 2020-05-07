@@ -4,5 +4,6 @@
 2. [Style Guide](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Style-Guide)
 
 **Front-end Development**
+1. [Progressive Enhancement](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Progressive-Enhancement)
 
 **Back-end Development**
