@@ -9,3 +9,4 @@
 
 **Back-end Development**
 1. [Package and Serve](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Package-and-Serve)
+2. [Query and Templating](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Query-and-Templating)
