@@ -2,7 +2,7 @@
 
 1. [Dating App Research](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Dating-App-Research)
 2. [Style Guide](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Style-Guide)
-3. [Wireflows and Static pages](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-Job-Story-&-Wireframes)
+3. [Job Story and Static pages](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-Job-Story-&-Wireframes)
 
 **Front-end Development**
 1. [Progressive Enhancement](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Progressive-Enhancement)
