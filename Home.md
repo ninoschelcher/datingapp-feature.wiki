@@ -1,6 +1,6 @@
 Welcome to the datingapp-feature wiki for Blok Tech!
 
-1. **Project Tech**
+**Project Tech**
 
 1. [Dating App Research](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Dating-App-Research)
 2. [Style Guide](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Style-Guide)
