@@ -1,10 +1,11 @@
 Welcome to the datingapp-feature wiki for Blok Tech!
 
-**Project Tech**
+1. **Project Tech**
 
 1. [Dating App Research](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Dating-App-Research)
 2. [Style Guide](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Style-Guide)
 3. [Job Story and Static pages](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-Job-Story-&-Wireframes)
+4. [Requirement List](https://github.com/ninoschelcher/datingapp-feature/wiki/4.-Requirement-List)
 
 **Front-end Development**
 1. [Progressive Enhancement](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Progressive-Enhancement)
