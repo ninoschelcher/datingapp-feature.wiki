@@ -8,6 +8,7 @@
 **Front-end Development**
 1. [Progressive Enhancement](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Progressive-Enhancement)
 2. [Code Plan](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Code-Plan)
+3. [JS Topic Research](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-JS-Topic-Research)
 
 **Back-end Development**
 1. [Package and Serve](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Package-and-Serve)
