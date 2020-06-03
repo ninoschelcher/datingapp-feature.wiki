@@ -18,3 +18,4 @@ Welcome to the datingapp-feature wiki for Blok Tech!
 1. [Package & Serve](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Package-and-Serve)
 2. [Query & Templating](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Query-and-Templating)
 3. [Input](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-Input)
+4. [Database Setup](https://github.com/ninoschelcher/datingapp-feature/wiki/4.-Database-Setup)
