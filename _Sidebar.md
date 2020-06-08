@@ -17,3 +17,4 @@
 2. [Query & Templating](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Query-and-Templating)
 3. [Input](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-Input)
 4. [Database Setup](https://github.com/ninoschelcher/datingapp-feature/wiki/4.-Database-Setup)
+5. [Topic Research](https://github.com/ninoschelcher/datingapp-feature/wiki/5. Topic-Research)
