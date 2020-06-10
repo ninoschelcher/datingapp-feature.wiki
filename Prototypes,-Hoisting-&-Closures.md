@@ -3,3 +3,5 @@
 ## Hoisting 
 
 ## Closures
+
+## Resources:
