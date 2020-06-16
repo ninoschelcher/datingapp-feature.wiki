@@ -1,5 +1,14 @@
 ## Prototypes
+_"Objects in JavaScript have an internal property known as prototype. It is simply a reference to another object and contains common attributes/properties across all instances of the object. An object’s prototype attribute specifies the object from which it inherits properties."_
 
+### Example
+![prototype](https://github.com/ninoschelcher/datingapp-feature/blob/master/wiki-images/prototypes.png)
+
+### Constructors
+_"The constructor method is a special method for creating and initializing an object created within a class."_
+
+### Why should you use Prototypes?
+When code gets more and more complex and you have to move more towards object oriented programming, Prototypes could come in handy to reduce complexity in code.
 
 
 ## Hoisting 
