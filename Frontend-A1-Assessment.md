@@ -157,6 +157,12 @@ _"The constructor method is a special method for creating and initializing an ob
 ### Why should you use Prototypes?
 When code gets more and more complex and you have to move more towards object oriented programming, Prototypes could come in handy to reduce complexity in code.
 
+## Context
+Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
+
+### Global Context
+
+### Function Context
 
 ## Hoisting 
 
