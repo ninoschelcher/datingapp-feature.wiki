@@ -1,1 +1,226 @@
 # Frontend A1 Assessment
+# Progressive Enhancement 
+
+"Progressive enhancement is a strategy for web design that emphasizes core web page content first. This strategy then progessively adds more nuanced and technically rigorous layers of presentation and features on top of the content as the end-user's browser/internet connection allow."
+
+Its more about optimization and stability for different browsers, devices and preferences than about having the fastest framework that works perfect on chrome but doesnt work well on other browsers.
+
+Progressive enhancement starts by building the basic features first and testing these across all browsers and devices and check if its a seamless experience to the users. If everything works you can work on the more complex features and do the same thing. This way you can literally progressively enhance your website.
+
+### Progressive enhancement consist of 6 core principles:
+
+- Basic **content** should be accessible to **all web browsers**
+- Basic **functionality** should be accessible to **all web browsers**
+- Sparse, semantic markup contains all content
+- Enhanced layout is provided by externally linked CSS
+- Enhanced behavior is provided by unobtrusive, externally linked JavaScript
+- End-user web browser preferences are respected
+
+### Pro's
+
+- Easy to use for users and search engine crawlers.
+- Forces you to initially plan your project as a functional system using only basic web technologies.
+- Foundation to fall back to when project grows more complex.
+- Easily maintainable.
+
+### Con's
+
+- You cant use complex front-end interfaces to build your project progressive enhancable.
+
+## Chapter 13
+
+**Network Protocol** — a style of communication over a network. There are different protocols for different actions on the internet. 
+
+**Hypertext Transfer Protocol (HTTP)** — a protocol for retreiving names resources like web pages or picture. It looks like this `GET /index.html HTTP`
+
+**Transmission Control Protocol (TCP)** — protocol that makes sure the files arrive and are send from the right place. It provides an abstraction of the network.
+
+## Chapter 14
+
+The browser uses a datastructure to represent a HTML document. This is called the **Document Object Model (DOM).** `document` gives access to the objects within the DOM.
+
+A data structure is called a **tree** when it has a branching structure.
+
+## Elementsbytagname exercise 
+
+```jsx
+function byTagName(node, tagName) {
+   return document.getElementsByTagName(tagName);
+}
+    
+console.log(byTagName(document.body, "h1").length);
+// → 1
+console.log(byTagName(document.body, "span").length);
+// → 3
+let para = document.querySelector("p");
+console.log(byTagName(para, "span").length);
+// → 2
+```
+
+### Resources
+
+- Wikipedia contributors. (2020b, 5 mei). Progressive enhancement. Geraadpleegd op 7 mei 2020, van [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
+- Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 7 mei 2020, van [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+- Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+- Progressive Enhancement - Seobility Wiki. (z.d.). Geraadpleegd op 7 mei 2020, van [https://www.seobility.net/en/wiki/Progressive_Enhancement](https://www.seobility.net/en/wiki/Progressive_Enhancement)
+
+## Higher Order Functions
+
+"Higher-Order function is a function that receives a function as an argument or returns the function as output." 
+
+Taking an other function as an argument is often referred as a callback function, because it is called back by the higher-order function. This is a concept that Javascript uses a lot.
+
+There are several different higher order functions that are built into Javascript, for example:
+
+- map
+- sort
+- reduce
+- filter
+- forEach
+
+### Example
+
+```jsx
+const double = n => n * 2
+
+[1, 2, 3, 4].map(double) // [ 2, 4, 6, 8 ]
+```
+
+### How am i gonna use HOF for my feature?
+
+Well, i have already been using forEach to load the user data into my ejs file. I'm not really sure if im gonna use other ones since i dont really know if i have to work with arrays for my project. 
+
+## Looping
+
+Looping is a concept used in Javascript to execute certain actions/statements repeatedly. There are a few loops that are used a lot in Javascript:
+
+- For
+- While
+- Do While
+
+Personally i only use For loops if i have to use them since thats just the first one i learned and is the easiest one for me to use. Maybe i will stumble upon a point where i have to use other loops.
+
+### For Loop
+
+A for loop is a loop used for repeating until a specific condition sends false back.
+
+```jsx
+let str = '';
+
+for (let i = 0; i < 9; i++) {
+  str = str + i;
+}
+
+console.log(str);
+// expected output: "012345678"
+```
+
+### While Loop
+
+A while statement executes its statements as long as a specified condition evaluates to true.
+
+```jsx
+let n = 0;
+let x = 0;
+while (n < 3) {
+  n++;
+  x += n;
+}
+```
+
+### Do While Loop
+
+The do...while statement repeats until a specified condition evaluates to false.
+
+```jsx
+let i = 0;
+do {
+  i += 1;
+  console.log(i);
+} while (i < 5);
+```
+
+### Resources
+
+- Cosset, D. (2019, 16 februari). Higher-order functions in Javascript. Geraadpleegd op 26 mei 2020, van [https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
+- Loops and iteration. (2020, 30 januari). Geraadpleegd op 26 mei 2020, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+
+## Prototypes
+_"Objects in JavaScript have an internal property known as prototype. It is simply a reference to another object and contains common attributes/properties across all instances of the object. An object’s prototype attribute specifies the object from which it inherits properties."_
+
+### Example
+![prototype](https://github.com/ninoschelcher/datingapp-feature/blob/master/wiki-images/prototypes.png)
+
+### Constructors
+_"The constructor method is a special method for creating and initializing an object created within a class."_
+
+### Why should you use Prototypes?
+When code gets more and more complex and you have to move more towards object oriented programming, Prototypes could come in handy to reduce complexity in code.
+
+
+## Hoisting 
+
+_"Conceptually, for example, a strict definition of hoisting suggests that variable and function declarations are physically moved to the top of your code, but this is not in fact what happens. Instead, the variable and function declarations are put into memory during the compile phase, but stay exactly where you typed them in your code."_
+
+An important thing to know about Hoisting is that 2 Javascript phases happen when hoisting is happening in Javascript. These 2 phases are the Creation Phase and the Execution Phase, these 2 together are called the execution context.
+
+### Creation Phase
+In the creation phase the JS engine scans over the document to find functions for example, the engine compiles this code (it doesn't execute it _yet_). It also scans which variables or function are present in the document and stores the names of these variables. This is where the hoisting happens, since it only 'scans' the document, it puts all the variables at the top of the document so you can use variables and functions before the function is actually written out and executed.
+
+```
+let firstName = "Nino" — undefined
+let lastName = "Schelcher" — undefined
+
+function getUserDetails() { — fn()
+	console.log(firstName + lastName);
+}
+
+getUserDetails();
+```
+
+### Execution Phase
+During the Execution Phase all variables gets the data that was stored in them assigned to it. From here on the code basically executes everything.
+
+```
+let firstName = "Nino" — "Nino"
+let lastName = "Schelcher" — "Schelcher"
+
+function getUserDetails() { — fn()
+	console.log(firstName + lastName);
+}
+
+getUserDetails();
+```
+
+
+## Closures
+
+_"A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function’s scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time."_
+
+So what it basically means is that inner functions can access variables of its outer functions and NOT the other way around  
+
+```jsx
+// global scope
+var henk1 = "henk1"
+console.log(henk4) //error
+function func1() {
+//local scope
+ var henk2 = "henk2"
+
+  function func2() {
+  //local scope
+  var henk3 = "henk3"
+
+    function func3() {
+    //local scope
+    var henk4 = "henk4"
+
+    console.log(henk1) // henk1
+    }
+  }
+}
+```
+### Resources:
+- Closures. (2020, 31 mei). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- Hoisting. (2020, 27 maart). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+- Mishra, R. (2020, 20 april). Prototypes in JavaScript - Better Programming. Geraadpleegd op 11 juni 2020, van https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
