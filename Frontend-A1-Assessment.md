@@ -212,8 +212,29 @@ When code gets more and more complex and you have to move more towards object or
 Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
 
 ### Global Context
+In global context which is outside of block and function scope, `this` refers to the global (window) object.
+```jsx
+console.log(this===window);
 
+//True
+```
 ### Function Context
+this in function context is determined by how a function is invoked.
+```jsx 
+var o = {
+  prop: 37,
+  f: function() {
+    return this.prop;
+  }
+};
+
+console.log(o.f());
+// => 37
+```
+
+### Resources: 
+- The many faces of “this” in Javascript. (2017, 6 oktober). Geraadpleegd op 17 juni 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e#:%7E:text=Context%20in%20JavaScript%20is%20related,the%20function%20is%20executing%20in.&text=this%20is%20determined%20by%20how%20a%20function%20is%20invoked.
+- This. (2020, 2 juni). Geraadpleegd op 17 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
 
 ## Hoisting 
 
@@ -224,7 +245,7 @@ An important thing to know about Hoisting is that 2 Javascript phases happen whe
 ### Creation Phase
 In the creation phase the JS engine scans over the document to find functions for example, the engine compiles this code (it doesn't execute it _yet_). It also scans which variables or function are present in the document and stores the names of these variables. This is where the hoisting happens, since it only 'scans' the document, it puts all the variables at the top of the document so you can use variables and functions before the function is actually written out and executed.
 
-```
+```jsx
 let firstName = "Nino" — undefined
 let lastName = "Schelcher" — undefined
 
@@ -238,7 +259,7 @@ getUserDetails();
 ### Execution Phase
 During the Execution Phase all variables gets the data that was stored in them assigned to it. From here on the code basically executes everything.
 
-```
+```jsx
 let firstName = "Nino" — "Nino"
 let lastName = "Schelcher" — "Schelcher"
 
