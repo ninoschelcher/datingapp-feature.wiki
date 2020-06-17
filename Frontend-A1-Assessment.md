@@ -64,6 +64,57 @@ console.log(byTagName(para, "span").length);
 - Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
 - Progressive Enhancement - Seobility Wiki. (z.d.). Geraadpleegd op 7 mei 2020, van [https://www.seobility.net/en/wiki/Progressive_Enhancement](https://www.seobility.net/en/wiki/Progressive_Enhancement)
 
+## Scope
+Scope is what determines the accessibility/visibility of variables. 
+
+* Every Function creates a new scope
+* Variables defined inside a function are not accessible from outside the function.
+
+There a 3 different types of scopes in JavaScript:
+* Global Scope
+* Function / Local Scope
+* Block Scope
+
+### Global Scope 
+
+A variable that is declared outside of a function, all scripts and functions on a webpage can access it.
+```jsx
+var greeting = 'Hello World!';
+function greet() {
+  console.log(greeting);
+}
+// Prints 'Hello World!'
+greet();
+```
+
+### Function / Local Scope
+A variable that is declared within a Javascript function. They can only be accessed from within the function.
+```jsx
+function greet() {
+  var greeting = 'Hello World!';
+  console.log(greeting);
+}
+// Prints 'Hello World!'
+greet();
+// Uncaught ReferenceError: greeting is not defined
+console.log(greeting);
+```
+
+### Block Scope
+A variable that is only accessable in a block statement. Examples are `for, if and while loops.`
+```jsx
+{
+  let greeting = 'Hello World!';
+  var lang = 'English';
+  console.log(greeting); // Prints 'Hello World!'
+}
+// Prints 'English'
+console.log(lang);
+// Uncaught ReferenceError: greeting is not defined
+console.log(greeting);
+```
+
+
 ## Higher Order Functions
 
 "Higher-Order function is a function that receives a function as an argument or returns the function as output." 
