@@ -10,9 +10,8 @@
 1. [Progressive Enhancement](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Progressive-Enhancement)
 2. [Code Plan](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Code-Plan)
 3. [HOF, Looping](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-HOF,-Looping)
-4. [Progressive Enhancement in feature](https://github.com/ninoschelcher/datingapp-feature/wiki/Progressive-Enhancement-in-feature)
-5. [Prototypes, Hoisting & Closures](https://github.com/ninoschelcher/datingapp-feature/wiki/Prototypes,-Hoisting-&-Closures)
-6. [Frontend A1 Assessment](https://github.com/ninoschelcher/datingapp-feature/wiki/Frontend-A1-Assessment)
+4. [Prototypes, Hoisting & Closures](https://github.com/ninoschelcher/datingapp-feature/wiki/Prototypes,-Hoisting-&-Closures)
+5. [Frontend A1 Assessment](https://github.com/ninoschelcher/datingapp-feature/wiki/Frontend-A1-Assessment)
 
 **Back-end Development**
 1. [Package & Serve](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Package-and-Serve)
