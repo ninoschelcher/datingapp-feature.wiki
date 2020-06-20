@@ -209,7 +209,7 @@ _"The constructor method is a special method for creating and initializing an ob
 When code gets more and more complex and you have to move more towards object oriented programming, Prototypes could come in handy to reduce complexity in code.
 
 ## Context
-Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
+Context is related to objects. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
 
 ### Global Context
 In global context which is outside of block and function scope, `this` refers to the global (window) object.
@@ -298,6 +298,8 @@ function func1() {
   }
 }
 ```
+
+Variables that are made and assigned in the global scope, can be accessed in a function.
 ### Resources:
 - Closures. (2020, 31 mei). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 - Hoisting. (2020, 27 maart). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
