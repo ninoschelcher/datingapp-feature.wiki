@@ -13,6 +13,8 @@ Welcome to the datingapp-feature wiki for Blok Tech!
 2. [Code Plan](https://github.com/ninoschelcher/datingapp-feature/wiki/2.-Code-Plan)
 3. [HOF, Looping](https://github.com/ninoschelcher/datingapp-feature/wiki/3.-HOF,-Looping)
 4. [Prototypes, Hoisting & Closures](https://github.com/ninoschelcher/datingapp-feature/wiki/Prototypes,-Hoisting-&-Closures)
+5. [Frontend A1 Assessment](https://github.com/ninoschelcher/datingapp-feature/wiki/Frontend-A1-Assessment)
+6. [Frontend A2 Assessment](https://github.com/ninoschelcher/datingapp-feature/wiki/Progressive-Enhancement-in-feature)
 
 **Back-end Development**
 1. [Package & Serve](https://github.com/ninoschelcher/datingapp-feature/wiki/1.-Package-and-Serve)
