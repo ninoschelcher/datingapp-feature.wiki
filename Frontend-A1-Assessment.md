@@ -57,12 +57,7 @@ console.log(byTagName(para, "span").length);
 // → 2
 ```
 
-### Resources
-
-- Wikipedia contributors. (2020b, 5 mei). Progressive enhancement. Geraadpleegd op 7 mei 2020, van [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
-- Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 7 mei 2020, van [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
-- Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
-- Progressive Enhancement - Seobility Wiki. (z.d.). Geraadpleegd op 7 mei 2020, van [https://www.seobility.net/en/wiki/Progressive_Enhancement](https://www.seobility.net/en/wiki/Progressive_Enhancement)
+***
 
 ## Scope
 Scope is what determines the accessibility/visibility of variables. 
@@ -88,7 +83,8 @@ greet();
 ```
 
 ### Function / Local Scope
-A variable that is declared within a Javascript function. They can only be accessed from within the function.
+When a variable is declared within a function it's connected to that function and therefor has a local scope. This means that these variables are only accessible within that function. This is why variables with the same name can be used in the same script aslong as they're defined in different functions.
+
 ```jsx
 function greet() {
   var greeting = 'Hello World!';
@@ -115,6 +111,8 @@ console.log(greeting);
 ```
 
 
+***
+
 ## Higher Order Functions
 
 "Higher-Order function is a function that receives a function as an argument or returns the function as output." 
@@ -140,6 +138,8 @@ const double = n => n * 2
 ### How am i gonna use HOF for my feature?
 
 Well, i have already been using forEach to load the user data into my ejs file. I'm not really sure if im gonna use other ones since i dont really know if i have to work with arrays for my project. 
+
+***
 
 ## Looping
 
@@ -191,10 +191,7 @@ do {
 } while (i < 5);
 ```
 
-### Resources
-
-- Cosset, D. (2019, 16 februari). Higher-order functions in Javascript. Geraadpleegd op 26 mei 2020, van [https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
-- Loops and iteration. (2020, 30 januari). Geraadpleegd op 26 mei 2020, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+***
 
 ## Prototypes
 _"Objects in JavaScript have an internal property known as prototype. It is simply a reference to another object and contains common attributes/properties across all instances of the object. An object’s prototype attribute specifies the object from which it inherits properties."_
@@ -207,6 +204,8 @@ _"The constructor method is a special method for creating and initializing an ob
 
 ### Why should you use Prototypes?
 When code gets more and more complex and you have to move more towards object oriented programming, Prototypes could come in handy to reduce complexity in code.
+
+***
 
 ## Context
 Context is related to objects. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
@@ -232,9 +231,7 @@ console.log(o.f());
 // => 37
 ```
 
-### Resources: 
-- The many faces of “this” in Javascript. (2017, 6 oktober). Geraadpleegd op 17 juni 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e#:%7E:text=Context%20in%20JavaScript%20is%20related,the%20function%20is%20executing%20in.&text=this%20is%20determined%20by%20how%20a%20function%20is%20invoked.
-- This. (2020, 2 juni). Geraadpleegd op 17 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+***
 
 ## Hoisting 
 
@@ -271,6 +268,8 @@ getUserDetails();
 ```
 
 
+***
+
 ## Closures
 
 _"A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function’s scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time."_
@@ -301,6 +300,15 @@ function func1() {
 
 Variables that are made and assigned in the global scope, can be accessed in a function.
 ### Resources:
+- Cosset, D. (2019, 16 februari). Higher-order functions in Javascript. Geraadpleegd op 26 mei 2020, van [https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
+- Loops and iteration. (2020, 30 januari). Geraadpleegd op 26 mei 2020, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+- Wikipedia contributors. (2020b, 5 mei). Progressive enhancement. Geraadpleegd op 7 mei 2020, van [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
+- Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 7 mei 2020, van [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+- Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+- Progressive Enhancement - Seobility Wiki. (z.d.). Geraadpleegd op 7 mei 2020, van [https://www.seobility.net/en/wiki/Progressive_Enhancement](https://www.seobility.net/en/wiki/Progressive_Enhancement)
 - Closures. (2020, 31 mei). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- The many faces of “this” in Javascript. (2017, 6 oktober). Geraadpleegd op 17 juni 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e#:%7E:text=Context%20in%20JavaScript%20is%20related,the%20function%20is%20executing%20in.&text=this%20is%20determined%20by%20how%20a%20function%20is%20invoked.
+- This. (2020, 2 juni). Geraadpleegd op 17 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
 - Hoisting. (2020, 27 maart). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 - Mishra, R. (2020, 20 april). Prototypes in JavaScript - Better Programming. Geraadpleegd op 11 juni 2020, van https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
