@@ -1,6 +1,6 @@
 # Progressive Enhancement in feature
 
-I've though a lot about how to progressively enhance my feature. So, for my feature i have the onboarding process for a user, he gets to upload an image about himself, fill in some information etc. So what i've done is progressively enhanced 3 things in my feature.
+I've though a lot about how to progressively enhance my feature. So, for my feature i have the onboarding process for a user, he gets to upload an image about himself, fill in some information etc. So what i've done is progressively enhanced 3 things in my feature. The app is available to see on [MeetYou](meetyoutech.herokuapp.com)
 
 
 ## Image Preview
