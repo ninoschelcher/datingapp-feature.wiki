@@ -18,4 +18,4 @@ You are able to change the images you uploaded during the onboarding on your pro
 
 ## Progress Bar
 
-Since you're going through a onboarding process with different steps, i added a progress bar to see how far in the process you are of filling up your profile with information.
+Since you're going through a onboarding process with different steps, i added a progress bar to see how far in the process you are of filling up your profile with information. ![Progress bar](https://github.com/ninoschelcher/datingapp-feature/blob/master/wiki-images/progressbar.gif)
