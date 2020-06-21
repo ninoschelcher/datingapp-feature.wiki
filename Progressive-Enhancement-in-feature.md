@@ -15,3 +15,7 @@ There are 2 steps where you get to upload an image that is gonna be displayed on
 You are able to change the images you uploaded during the onboarding on your profile. When you hover over the image on your profile, you can see a pencil where you can upload a new picture for your profile.
 
 ![profile pic change](https://github.com/ninoschelcher/datingapp-feature/blob/master/wiki-images/profilepicchange.gif)
+
+## Progress Bar
+
+Since you're going through a onboarding process with different steps, i added a progress bar to see how far in the process you are of filling up your profile with information.
