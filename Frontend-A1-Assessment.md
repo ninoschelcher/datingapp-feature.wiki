@@ -27,36 +27,6 @@ Progressive enhancement starts by building the basic features first and testing 
 
 - You cant use complex front-end interfaces to build your project progressive enhancable.
 
-## Chapter 13
-
-**Network Protocol** — a style of communication over a network. There are different protocols for different actions on the internet. 
-
-**Hypertext Transfer Protocol (HTTP)** — a protocol for retreiving names resources like web pages or picture. It looks like this `GET /index.html HTTP`
-
-**Transmission Control Protocol (TCP)** — protocol that makes sure the files arrive and are send from the right place. It provides an abstraction of the network.
-
-## Chapter 14
-
-The browser uses a datastructure to represent a HTML document. This is called the **Document Object Model (DOM).** `document` gives access to the objects within the DOM.
-
-A data structure is called a **tree** when it has a branching structure.
-
-## Elementsbytagname exercise 
-
-```jsx
-function byTagName(node, tagName) {
-   return document.getElementsByTagName(tagName);
-}
-    
-console.log(byTagName(document.body, "h1").length);
-// → 1
-console.log(byTagName(document.body, "span").length);
-// → 3
-let para = document.querySelector("p");
-console.log(byTagName(para, "span").length);
-// → 2
-```
-
 ***
 
 ## Scope
