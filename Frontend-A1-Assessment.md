@@ -178,28 +178,25 @@ When code gets more and more complex and you have to move more towards object or
 ***
 
 ## Context
-Context is related to objects. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
+Context is always the value of the this keyword which is a reference to the object that “owns” the currently executing code or the function where it’s looked at.
 
-### Global Context
-In global context which is outside of block and function scope, `this` refers to the global (window) object.
 ```jsx
-console.log(this===window);
-
-//True
-```
-### Function Context
-this in function context is determined by how a function is invoked.
-```jsx 
-var o = {
-  prop: 37,
-  f: function() {
-    return this.prop;
-  }
+const User = function(firstname, lastname) {
+  /* the 'this' refers to User */
+  this.firstname = firstname;
+  this.lastname = lastname;
+  this.fullName = function() {
+    alert( "My name is: " + this.firstname + this.lastname);
+  };
 };
 
-console.log(o.f());
-// => 37
+let nino = new User("Nino", "Schelcher");
+console.log(nino.firstname, nino.lastname, nino.fullName()); //"Nino", "Schelcher", "My name is Nino Schelcher"
+
 ```
+
+Each function has it's own execution context (functional execution context). Just like closure, the functional execution context has all the access to the global execution context, but it's not the other way around. The global execution context doesn't have access to the functional one.
+
 
 ***
 
@@ -279,6 +276,6 @@ Variables that are made and assigned in the global scope, can be accessed in a f
 - Closures. (2020, 31 mei). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 - The many faces of “this” in Javascript. (2017, 6 oktober). Geraadpleegd op 17 juni 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e#:%7E:text=Context%20in%20JavaScript%20is%20related,the%20function%20is%20executing%20in.&text=this%20is%20determined%20by%20how%20a%20function%20is%20invoked.
 - This. (2020, 2 juni). Geraadpleegd op 17 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
-
+- Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 21 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
 - Hoisting. (2020, 27 maart). Geraadpleegd op 11 juni 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 - Mishra, R. (2020, 20 april). Prototypes in JavaScript - Better Programming. Geraadpleegd op 11 juni 2020, van https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
