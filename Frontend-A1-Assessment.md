@@ -141,12 +141,23 @@ console.log(str);
 A while statement executes its statements as long as a specified condition evaluates to true.
 
 ```jsx
-let n = 0;
-let x = 0;
-while (n < 3) {
-  n++;
-  x += n;
+var text = "";
+var i = 0;
+while (i < 10) {
+  text += "<br>The number is " + i;
+  i++;
 }
+//The number is 0
+//The number is 1
+//The number is 2
+//The number is 3
+//The number is 4
+//The number is 5
+//The number is 6
+//The number is 7
+//The number is 8
+//The number is 9
+
 ```
 
 ### Do While Loop
@@ -154,11 +165,24 @@ while (n < 3) {
 The do...while statement repeats until a specified condition evaluates to false.
 
 ```jsx
-let i = 0;
+var text = ""
+var i = 0;
+
 do {
-  i += 1;
-  console.log(i);
-} while (i < 5);
+  text += "<br>The number is " + i;
+  i++;
+}
+while (i < 10);  
+//The number is 0
+//The number is 1
+//The number is 2
+//The number is 3
+//The number is 4
+//The number is 5
+//The number is 6
+//The number is 7
+//The number is 8
+//The number is 9
 ```
 
 ***
@@ -269,6 +293,7 @@ Variables that are made and assigned in the global scope, can be accessed in a f
 ### Resources:
 - Cosset, D. (2019, 16 februari). Higher-order functions in Javascript. Geraadpleegd op 26 mei 2020, van [https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
 - Loops and iteration. (2020, 30 januari). Geraadpleegd op 26 mei 2020, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+- JavaScript while Loop. (z.d.). Geraadpleegd op 21 juni 2020, van https://www.w3schools.com/Js/js_loop_while.asp
 - Wikipedia contributors. (2020b, 5 mei). Progressive enhancement. Geraadpleegd op 7 mei 2020, van [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
 - Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 7 mei 2020, van [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 - Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
